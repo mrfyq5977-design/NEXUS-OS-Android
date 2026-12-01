@@ -1,22 +1,4 @@
-plugins { id 'com.android.application' }
 
-android {
-    namespace 'com.nexus.os'
-    compileSdk 35
-
-    defaultConfig {
-        applicationId 'com.nexus.os'
-        minSdk 23
-        targetSdk 35
-        versionCode 1
-        versionName '1.0'
-    }
-
-    // Debug APK is directly installable. Release artifacts require a private upload key
-    // before publishing to Google Play.
-    buildTypes {
-        release {
-            minifyEnabled false
-        }
-    }
+plugins {
+    id 'com.android.application' version '8.7.3' apply false
 }
