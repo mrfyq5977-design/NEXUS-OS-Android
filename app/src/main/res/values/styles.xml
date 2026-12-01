@@ -1,29 +1,15 @@
-name: Build NEXUS OS Android
-on:
-  workflow_dispatch:
-  push:
-    branches: [ main ]
-permissions:
-  contents: read
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-      - name: Set up Java
-        uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: '17'
-      - name: Set up Gradle
-        uses: gradle/actions/setup-gradle@v4
-      - name: Build APK and AAB
-        run: gradle --no-daemon assembleDebug bundleRelease
-      - name: Upload APK and AAB
-        uses: actions/upload-artifact@v4
-        with:
-          name: NEXUS-OS-Android
-          path: |
-            app/build/outputs/apk/debug/*.apk
-            app/build/outputs/bundle/release/*.aab
+
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#0B1F3A</item>
+        <item name="colorPrimaryVariant">#071629</item>
+        <item name="colorSecondary">#D4AF37</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:statusBarColor">#071629</item>
+        <item name="android:navigationBarColor">#071629</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+</resources>
