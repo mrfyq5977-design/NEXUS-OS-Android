@@ -1,14 +1,24 @@
 
 <resources>
 
-    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
-        <item name="colorPrimary">#0B1F3A</item>
-        <item name="colorPrimaryVariant">#071629</item>
-        <item name="colorSecondary">#D4AF37</item>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+
         <item name="android:fontFamily">sans</item>
-        <item name="android:statusBarColor">#071629</item>
-        <item name="android:navigationBarColor">#071629</item>
-        <item name="android:windowLightStatusBar">false</item>
+
+        <!-- اللون الأساسي -->
+        <item name="android:colorAccent">#3985E8</item>
+
+        <!-- خلفية التطبيق -->
+        <item name="android:windowBackground">#F5F8FF</item>
+
+        <!-- شريط الحالة -->
+        <item name="android:statusBarColor">#F5F8FF</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+        <!-- شريط التنقل السفلي للهاتف -->
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowLightNavigationBar">true</item>
+
     </style>
 
 </resources>
