@@ -6,7 +6,7 @@ plugins {
 
 android {
     namespace 'com.nexus.os'
-    compileSdk 35
+    minSdk 24
 
     defaultConfig {
         applicationId 'com.nexus.os'
