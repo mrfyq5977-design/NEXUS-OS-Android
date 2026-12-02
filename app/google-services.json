@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "372784813176",
+    "project_id": "nexus-os-660b3",
+    "storage_bucket": "nexus-os-660b3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:372784813176:android:3a3c42670e69fec6f0098d",
+        "android_client_info": {
+          "package_name": "com.nexus.os"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBP8iY8elyxY09ga5sum2F9V_enDgvrkFg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
